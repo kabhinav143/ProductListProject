@@ -1,0 +1,6 @@
+framework module Pods_GIG_AlphaTests {
+  umbrella header "Pods-GIG AlphaTests-umbrella.h"
+
+  export *
+  module * { export * }
+}

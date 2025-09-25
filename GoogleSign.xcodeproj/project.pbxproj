@@ -1,0 +1,660 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E09EF28C2E74038D004288FE /* FirebaseAI in Frameworks */ = {isa = PBXBuildFile; productRef = E09EF28B2E74038D004288FE /* FirebaseAI */; };
+		E09EF28E2E74038D004288FE /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = E09EF28D2E74038D004288FE /* FirebaseAnalytics */; };
+		E09EF2902E74038D004288FE /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = E09EF28F2E74038D004288FE /* FirebaseAnalyticsCore */; };
+		E09EF2922E74038D004288FE /* FirebaseAnalyticsIdentitySupport in Frameworks */ = {isa = PBXBuildFile; productRef = E09EF2912E74038D004288FE /* FirebaseAnalyticsIdentitySupport */; };
+		E09EF2942E74038D004288FE /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = E09EF2932E74038D004288FE /* FirebaseAppCheck */; };
+		E09EF3472E7423B6004288FE /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = E09EF3462E7423B6004288FE /* GoogleSignIn */; };
+		E09EF3492E7423B6004288FE /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E09EF3482E7423B6004288FE /* GoogleSignInSwift */; };
+		E09EF34B2E74277B004288FE /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = E09EF34A2E74277B004288FE /* FirebaseAuth */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E09EF2512E73EAF4004288FE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E09EF2322E73EAF2004288FE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E09EF2392E73EAF2004288FE;
+			remoteInfo = GoogleSign;
+		};
+		E09EF25B2E73EAF4004288FE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E09EF2322E73EAF2004288FE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E09EF2392E73EAF2004288FE;
+			remoteInfo = GoogleSign;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		E09EF23A2E73EAF2004288FE /* GoogleSign.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GoogleSign.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E09EF2502E73EAF4004288FE /* GoogleSignTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GoogleSignTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E09EF25A2E73EAF4004288FE /* GoogleSignUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GoogleSignUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E09EF3442E74234A004288FE /* GoogleSignIn-iOS-9.0.0 */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = "GoogleSignIn-iOS-9.0.0"; path = "Pods/GoogleSignIn-iOS-9.0.0"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E09EF2622E73EAF4004288FE /* Exceptions for "GoogleSign" folder in "GoogleSign" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E09EF2392E73EAF2004288FE /* GoogleSign */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		E09EF23C2E73EAF2004288FE /* GoogleSign */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E09EF2622E73EAF4004288FE /* Exceptions for "GoogleSign" folder in "GoogleSign" target */,
+			);
+			path = GoogleSign;
+			sourceTree = "<group>";
+		};
+		E09EF2532E73EAF4004288FE /* GoogleSignTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GoogleSignTests;
+			sourceTree = "<group>";
+		};
+		E09EF25D2E73EAF4004288FE /* GoogleSignUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GoogleSignUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E09EF2372E73EAF2004288FE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E09EF2922E74038D004288FE /* FirebaseAnalyticsIdentitySupport in Frameworks */,
+				E09EF28E2E74038D004288FE /* FirebaseAnalytics in Frameworks */,
+				E09EF3492E7423B6004288FE /* GoogleSignInSwift in Frameworks */,
+				E09EF2902E74038D004288FE /* FirebaseAnalyticsCore in Frameworks */,
+				E09EF2942E74038D004288FE /* FirebaseAppCheck in Frameworks */,
+				E09EF28C2E74038D004288FE /* FirebaseAI in Frameworks */,
+				E09EF3472E7423B6004288FE /* GoogleSignIn in Frameworks */,
+				E09EF34B2E74277B004288FE /* FirebaseAuth in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E09EF24D2E73EAF4004288FE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E09EF2572E73EAF4004288FE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E09EF2312E73EAF2004288FE = {
+			isa = PBXGroup;
+			children = (
+				E09EF23C2E73EAF2004288FE /* GoogleSign */,
+				E09EF2532E73EAF4004288FE /* GoogleSignTests */,
+				E09EF25D2E73EAF4004288FE /* GoogleSignUITests */,
+				E09EF23B2E73EAF2004288FE /* Products */,
+				E09EF3442E74234A004288FE /* GoogleSignIn-iOS-9.0.0 */,
+			);
+			sourceTree = "<group>";
+		};
+		E09EF23B2E73EAF2004288FE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E09EF23A2E73EAF2004288FE /* GoogleSign.app */,
+				E09EF2502E73EAF4004288FE /* GoogleSignTests.xctest */,
+				E09EF25A2E73EAF4004288FE /* GoogleSignUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E09EF2392E73EAF2004288FE /* GoogleSign */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E09EF2632E73EAF4004288FE /* Build configuration list for PBXNativeTarget "GoogleSign" */;
+			buildPhases = (
+				E09EF2362E73EAF2004288FE /* Sources */,
+				E09EF2372E73EAF2004288FE /* Frameworks */,
+				E09EF2382E73EAF2004288FE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E09EF23C2E73EAF2004288FE /* GoogleSign */,
+			);
+			name = GoogleSign;
+			packageProductDependencies = (
+				E09EF28B2E74038D004288FE /* FirebaseAI */,
+				E09EF28D2E74038D004288FE /* FirebaseAnalytics */,
+				E09EF28F2E74038D004288FE /* FirebaseAnalyticsCore */,
+				E09EF2912E74038D004288FE /* FirebaseAnalyticsIdentitySupport */,
+				E09EF2932E74038D004288FE /* FirebaseAppCheck */,
+				E09EF3462E7423B6004288FE /* GoogleSignIn */,
+				E09EF3482E7423B6004288FE /* GoogleSignInSwift */,
+				E09EF34A2E74277B004288FE /* FirebaseAuth */,
+			);
+			productName = GoogleSign;
+			productReference = E09EF23A2E73EAF2004288FE /* GoogleSign.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E09EF24F2E73EAF4004288FE /* GoogleSignTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E09EF2682E73EAF4004288FE /* Build configuration list for PBXNativeTarget "GoogleSignTests" */;
+			buildPhases = (
+				E09EF24C2E73EAF4004288FE /* Sources */,
+				E09EF24D2E73EAF4004288FE /* Frameworks */,
+				E09EF24E2E73EAF4004288FE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E09EF2522E73EAF4004288FE /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E09EF2532E73EAF4004288FE /* GoogleSignTests */,
+			);
+			name = GoogleSignTests;
+			packageProductDependencies = (
+			);
+			productName = GoogleSignTests;
+			productReference = E09EF2502E73EAF4004288FE /* GoogleSignTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E09EF2592E73EAF4004288FE /* GoogleSignUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E09EF26B2E73EAF4004288FE /* Build configuration list for PBXNativeTarget "GoogleSignUITests" */;
+			buildPhases = (
+				E09EF2562E73EAF4004288FE /* Sources */,
+				E09EF2572E73EAF4004288FE /* Frameworks */,
+				E09EF2582E73EAF4004288FE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E09EF25C2E73EAF4004288FE /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E09EF25D2E73EAF4004288FE /* GoogleSignUITests */,
+			);
+			name = GoogleSignUITests;
+			packageProductDependencies = (
+			);
+			productName = GoogleSignUITests;
+			productReference = E09EF25A2E73EAF4004288FE /* GoogleSignUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E09EF2322E73EAF2004288FE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					E09EF2392E73EAF2004288FE = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					E09EF24F2E73EAF4004288FE = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = E09EF2392E73EAF2004288FE;
+					};
+					E09EF2592E73EAF4004288FE = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = E09EF2392E73EAF2004288FE;
+					};
+				};
+			};
+			buildConfigurationList = E09EF2352E73EAF2004288FE /* Build configuration list for PBXProject "GoogleSign" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E09EF2312E73EAF2004288FE;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E09EF28A2E74038D004288FE /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				E09EF3452E7423B6004288FE /* XCLocalSwiftPackageReference "Pods/GoogleSignIn-iOS-9.0.0" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E09EF23B2E73EAF2004288FE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E09EF2392E73EAF2004288FE /* GoogleSign */,
+				E09EF24F2E73EAF4004288FE /* GoogleSignTests */,
+				E09EF2592E73EAF4004288FE /* GoogleSignUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E09EF2382E73EAF2004288FE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E09EF24E2E73EAF4004288FE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E09EF2582E73EAF4004288FE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E09EF2362E73EAF2004288FE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E09EF24C2E73EAF4004288FE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E09EF2562E73EAF4004288FE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E09EF2522E73EAF4004288FE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E09EF2392E73EAF2004288FE /* GoogleSign */;
+			targetProxy = E09EF2512E73EAF4004288FE /* PBXContainerItemProxy */;
+		};
+		E09EF25C2E73EAF4004288FE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E09EF2392E73EAF2004288FE /* GoogleSign */;
+			targetProxy = E09EF25B2E73EAF4004288FE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E09EF2642E73EAF4004288FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GoogleSign/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = abhinav.GoogleSign;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E09EF2652E73EAF4004288FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GoogleSign/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = abhinav.GoogleSign;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E09EF2662E73EAF4004288FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E09EF2672E73EAF4004288FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E09EF2692E73EAF4004288FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = abhinav.GoogleSignTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GoogleSign.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GoogleSign";
+			};
+			name = Debug;
+		};
+		E09EF26A2E73EAF4004288FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = abhinav.GoogleSignTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GoogleSign.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GoogleSign";
+			};
+			name = Release;
+		};
+		E09EF26C2E73EAF4004288FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = abhinav.GoogleSignUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GoogleSign;
+			};
+			name = Debug;
+		};
+		E09EF26D2E73EAF4004288FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = abhinav.GoogleSignUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GoogleSign;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E09EF2352E73EAF2004288FE /* Build configuration list for PBXProject "GoogleSign" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E09EF2662E73EAF4004288FE /* Debug */,
+				E09EF2672E73EAF4004288FE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E09EF2632E73EAF4004288FE /* Build configuration list for PBXNativeTarget "GoogleSign" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E09EF2642E73EAF4004288FE /* Debug */,
+				E09EF2652E73EAF4004288FE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E09EF2682E73EAF4004288FE /* Build configuration list for PBXNativeTarget "GoogleSignTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E09EF2692E73EAF4004288FE /* Debug */,
+				E09EF26A2E73EAF4004288FE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E09EF26B2E73EAF4004288FE /* Build configuration list for PBXNativeTarget "GoogleSignUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E09EF26C2E73EAF4004288FE /* Debug */,
+				E09EF26D2E73EAF4004288FE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		E09EF3452E7423B6004288FE /* XCLocalSwiftPackageReference "Pods/GoogleSignIn-iOS-9.0.0" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "Pods/GoogleSignIn-iOS-9.0.0";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E09EF28A2E74038D004288FE /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.2.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E09EF28B2E74038D004288FE /* FirebaseAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E09EF28A2E74038D004288FE /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAI;
+		};
+		E09EF28D2E74038D004288FE /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E09EF28A2E74038D004288FE /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		E09EF28F2E74038D004288FE /* FirebaseAnalyticsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E09EF28A2E74038D004288FE /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsCore;
+		};
+		E09EF2912E74038D004288FE /* FirebaseAnalyticsIdentitySupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E09EF28A2E74038D004288FE /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsIdentitySupport;
+		};
+		E09EF2932E74038D004288FE /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E09EF28A2E74038D004288FE /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+		E09EF3462E7423B6004288FE /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GoogleSignIn;
+		};
+		E09EF3482E7423B6004288FE /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GoogleSignInSwift;
+		};
+		E09EF34A2E74277B004288FE /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E09EF28A2E74038D004288FE /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = E09EF2322E73EAF2004288FE /* Project object */;
+}
